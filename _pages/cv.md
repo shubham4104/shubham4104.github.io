@@ -18,13 +18,30 @@ San Diego, California, United States | shubhamatucsd@gmail.com
 ### Summary
 Exploring the frontiers of technology with a Master's in Computer Science from UC San Diego, I specialize in Artificial Intelligence, keen on transforming complex theories into impactful applications. My journey in software development has been marked by key roles at Infineon Technologies and NatWest Group, where I honed my skills in Python, C/C++, and Java, and excelled in project optimization and collaborative innovation. I'm actively pursuing opportunities in Software Development and Machine Learning, eager to contribute my analytical and creative acumen to a forward-thinking team.
 
+**Latest:** I'm a software engineer who combines deep algorithmic expertise from my Master's in Computer Science with AI specialization at UCSD with large-scale systems experience at PlayStation, giving me both the theoretical foundation in artificial intelligence and practical skills to architect scalable solutions.
+
 ### Experience
+
+**Sony Interactive Entertainment (PlayStation)**  
+**Software Engineer II**  
+*July 2024 - Present | California, United States*  
+As part of the engineering team at PlayStation, I build and scale secure, cloud-native microservices that power core features across PlayStation's digital ecosystem.
+- **AI Agent Platform:** Designed and deployed an AI agent service that automates key customer workflows, reducing refund resolution time and accelerating feature delivery through agentic orchestration.
+- **Enterprise AI Platform:** Architected an enterprise AI platform serving 3,000+ users with an MCP authentication gateway and a multi-model AI gateway supporting OpenAI/Anthropic specifications; implemented a Langfuse observability layer for real-time tracing, cost monitoring, and performance analytics; leading a production agentic orchestration platform with GitHub, Jira, and Confluence integrations.
+- **Secure Identity Management:** Built a resilient Okta integration service to programmatically lock and unlock user accounts using Redis caching, distributed persistence, and high availability patterns.
+- **Cloud Infrastructure at Scale:** Deployed stateless, event-driven microservices using AWS EKS, ECS, ECR, and SQS for scalable asynchronous processing.
+- **Spring 6 Modernization:** Led the migration to Spring 6, enhancing Spring Security configurations and implementing modern CSRF protection.
+- **Resilience Engineering:** Implemented functional, decorator-based Resilience4j configurations for circuit breaking, timeouts, and retries to improve service stability.
+- **Internal Tooling:** Refactored internal shared libraries using the Maven Shade Plugin to maintain backward compatibility across legacy and updated services.
+- **AI Enablement and Education:** Conducted team sessions to promote safe and effective AI integration, aligning with SIE policies and helping teams adopt agent-based workflows.
+- **Cross-Functional Collaboration:** Worked closely with Security, DevOps, and backend teams to ensure smooth rollouts and minimal downtime during platform upgrades.
 
 **UC San Diego**  
 **Graduate Teaching Assistant**  
 *Prof. Miles Jones*  
 - CSE 101 (Spring 2024): Algorithm Design and Analysis, March 2024 - Present  
 - CSE 101 (Winter 2024): Algorithm Design and Analysis, January 2024 - March 2024  
+- CSE 101 (Spring 2023): Algorithm Design and Analysis, April 2023 - June 2023  
 
 *Prof. Quang Bach*  
 - CSE 101 (Fall 2023): Algorithm Design and Analysis, September 2023 - December 2023  
@@ -47,6 +64,10 @@ Exploring the frontiers of technology with a Master's in Computer Science from U
 **Infineon Technologies**  
 **SDE Intern**  
 - Improved chip design by developing an auto-placement engine in C++ and Python, reducing chip lifecycle time from 6 months to 2 weeks and utilizing mathematical calculations and software development to generate design data and ML algorithms to predict congestion hotspots, August 2020 - June 2021
+
+**Kneo Automation Pvt Ltd**  
+**Project Intern**  
+- Predicted errors occurring in machines using time series prediction, May 2019 - July 2019  
 
 ## Projects
 
@@ -85,6 +106,11 @@ Master of Science - MS, Computer Science, 2022 - 2024
 
 **Vishwakarma Institute of Technology**  
 Bachelor of Technology - BTech, 2017 - 2021  
+
+### Top Skills
+- Circuit Breakers  
+- Redis  
+- Chaos Engineering  
 
 ### Certifications
 - The Bits and Bytes of Computer Networking  
