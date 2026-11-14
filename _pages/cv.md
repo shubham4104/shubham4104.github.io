@@ -10,7 +10,7 @@ redirect_from:
 {% include base_path %}
 
 ## Shubham Balasaheb Thorat
-San Diego, California, United States | shubhamatucsd@gmail.com  
+San Francisco, California, United States | shubhamatucsd@gmail.com  
 [LinkedIn](https://www.linkedin.com/in/sbt4104) | [GitHub](http://github.com/sbt4104) | [HackerRank](https://www.hackerrank.com/sbt4104) | [YouTube](https://youtube.com/@shubhamthorat3018?feature=shared)
 
 ---
@@ -39,7 +39,7 @@ As part of the engineering team at PlayStation, I build and scale secure, cloud-
 **UC San Diego**  
 **Graduate Teaching Assistant**  
 *Prof. Miles Jones*  
-- CSE 101 (Spring 2024): Algorithm Design and Analysis, March 2024 - Present  
+- CSE 101 (Spring 2024): Algorithm Design and Analysis, March 2024 - June 2024  
 - CSE 101 (Winter 2024): Algorithm Design and Analysis, January 2024 - March 2024  
 - CSE 101 (Spring 2023): Algorithm Design and Analysis, April 2023 - June 2023  
 
@@ -51,7 +51,7 @@ As part of the engineering team at PlayStation, I build and scale secure, cloud-
 
 **UC San Diego Jacobs School of Engineering**  
 **Student Researcher**  
-- Engaged in high complexity non-convex hyperparameter optimization tasks using Simulated Annealing, Monte Carlo Tree Search (MCTS), and Upper Confidence Bounds for Trees (UCT) & Reinforcement Learning, March 2023 - Present
+- Engaged in high complexity non-convex hyperparameter optimization tasks using Simulated Annealing, Monte Carlo Tree Search (MCTS), and Upper Confidence Bounds for Trees (UCT) & Reinforcement Learning, March 2023 - March 2024
 
 **Infineon Technologies**  
 **Specialist - Software Development**  

@@ -12,13 +12,13 @@ redirect_from:
 
 **Latest:** I'm now a **Software Engineer II at Sony Interactive Entertainment (PlayStation)** in San Francisco, California (July 2024 – Present). I combine deep algorithmic expertise from my Master's in Computer Science with an AI specialization at UCSD with large-scale systems experience at PlayStation, giving me both the theoretical foundation in artificial intelligence and the practical skills to architect scalable solutions.
 
-Hello, I'm **Shubham Balasaheb Thorat**. I'm currently a **Master's student in Computer Science at the University of California, San Diego (UCSD)**, expecting to graduate in June 2024. I am deeply involved in cutting-edge research and teaching, working under the guidance of **Professor Sicun Gao** on advanced algorithms for chip placement and optimization.
+Hello, I'm **Shubham Balasaheb Thorat**. I completed my **Master's in Computer Science at the University of California, San Diego (UCSD)** in June 2024. During my Master's I was deeply involved in cutting-edge research and teaching, working under the guidance of **Professor Sicun Gao** on advanced algorithms for chip placement and optimization.
 
 ## Education
 
 - **Master of Science in Computer Science**  
   *University of California, San Diego*  
-  Expected June 2024 | Current GPA: 3.84/4.0
+  Graduated June 2024 | GPA: 3.84/4.0
 
 - **Bachelor of Technology in Electronics Engineering**  
   *Vishwakarma Institute of Technology, Pune*  
@@ -42,7 +42,7 @@ Hello, I'm **Shubham Balasaheb Thorat**. I'm currently a **Master's student in C
 
 - **Student Researcher & Teaching Assistant**  
   *University of California, San Diego*  
-  Apr 2023 - Present  
+  Apr 2023 - Jun 2024  
   Roles include teaching assistant for CSE 101: Design and Analysis of Algorithms and FinDS: Foundations in Data Science, enhancing student understanding in topics such as Graph Algorithms and Complexity Theory.
 
 - **Specialist - Software Engineer**  
