@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Shubham Thorat"
 title_separator          : "-"
 name                     : &name "Shubham Thorat"
-description              : &description "personal description"
+description              : &description "Shubham Thorat: software engineer at PlayStation and independent researcher working on the reliability of large language models."
 url                      : https://shubham4104.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shubham4104/shubham4104.github.io"
@@ -24,7 +24,7 @@ author:
   avatar           : "Profile.png"
   name             : "Shubham Thorat"
   pronouns         : # example: "she/her"  
-  bio              : "Software Engineer II @ PlayStation | MS CS @UC San Diego"
+  bio              : "Software Engineer II at PlayStation. Independent researcher on LLM reliability. MS CS, UC San Diego."
   location         : "San Francisco, California"
   employer         : "Sony Interactive Entertainment (PlayStation)"
   uri              : # URL
@@ -32,18 +32,17 @@ author:
   
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # URL
+  googlescholar    : "https://scholar.google.com/citations?user=zK12IZEAAAAJ"
   impactstory      : # URL
-  orcid            : # URL
+  orcid            : "https://orcid.org/0009-0007-8307-5081"
   pubmed           : # URL
   researchgate     : # URL
-  youtube          : https://www.youtube.com/channel/UCX0QyqwcrAt-STO5NEXRm0g
   
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "shubham4104"
+  github           : "sbt4104"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
   
@@ -70,7 +69,7 @@ author:
   weibo            : # Username
   wikipedia        : # Username
   xing             : # Username
-  youtube          : # Username
+  youtube          : "https://www.youtube.com/@shubhamthorat3018"
   zhihu            : # URL
 
 

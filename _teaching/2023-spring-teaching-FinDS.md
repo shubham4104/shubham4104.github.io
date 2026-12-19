@@ -1,5 +1,5 @@
 ---
-title: "Teaching Experience: FinDS - Foundations in Data Science"
+title: "Summer 2023 - Teaching Experience: FinDS - Foundations in Data Science"
 collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/2023-spring-teaching-FinDS
@@ -8,7 +8,7 @@ date: 2023-06-19
 location: "San Diego, CA, USA"
 ---
 
-This section outlines my experience as a Teaching Assistant for the undergraduate course **FinDS: Foundations in Data Science** under Professor Rajiv Gandhi at the University of California, San Diego during the Spring 2023 term.
+This section outlines my experience as a Teaching Assistant for the undergraduate course **FinDS: Foundations in Data Science** under Professor Rajiv Gandhi at the University of California, San Diego during the Summer 2023 term.
 
 Introduction to FinDS
 ======

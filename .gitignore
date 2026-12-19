@@ -10,3 +10,13 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Personal files kept locally, not published
+/Profile.pdf
+
+# macOS and local Jekyll build files
+.DS_Store
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/
