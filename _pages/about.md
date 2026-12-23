@@ -14,9 +14,15 @@ Alongside my engineering work, I do **independent research on the reliability of
 
 ## News
 
+- **Dec 2026:** My paper *Pushing a Language Model toward Agreement Lowers "I Don't Know", but Random Pushes Move It Too* was accepted at the [AAAI-27 Workshop ANTHROLOGOS](/publication/2026-pushing-toward-agreement) (To Be or Not to Be Anthropomorphic: Mechanism vs. Illusion in AI).
 - **Dec 2026:** My paper *Users Who Admit Wrongdoing Get Worse Answers from Language Models* was accepted at the [AAAI-27 Workshop on Human-AI Collaboration (HAIC)](/publication/2026-users-who-admit-wrongdoing). I'll present it in Montréal in February 2027.
 
 ## Research
+
+**Pushing a Language Model toward Agreement Lowers "I Don't Know", but Random Pushes Move It Too**  
+Shubham Thorat  
+*Accepted at the AAAI-27 Workshop ANTHROLOGOS, 2027*  
+[PDF](/files/Thorat_2026_Pushing_Toward_Agreement.pdf) · [Abstract & BibTeX](/publication/2026-pushing-toward-agreement)
 
 **Users Who Admit Wrongdoing Get Worse Answers from Language Models**  
 Shubham Thorat  

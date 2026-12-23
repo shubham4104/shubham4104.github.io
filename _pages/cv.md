@@ -18,6 +18,10 @@ Reliability of large language models: abstention and "I don't know", hallucinati
 
 ## Publications
 
+- **Pushing a Language Model toward Agreement Lowers "I Don't Know", but Random Pushes Move It Too.**  
+  Shubham Thorat. *Accepted at the AAAI-27 Workshop ANTHROLOGOS: To Be or Not to Be Anthropomorphic: Mechanism vs. Illusion in AI*, Montréal, February 2027.  
+  [PDF](/files/Thorat_2026_Pushing_Toward_Agreement.pdf) · [Abstract & BibTeX](/publication/2026-pushing-toward-agreement)
+
 - **Users Who Admit Wrongdoing Get Worse Answers from Language Models.**  
   Shubham Thorat. *Accepted at the AAAI-27 Workshop on Human-AI Collaboration (HAIC)*, Montréal, February 2027.  
   [PDF](/files/Thorat_2026_Users_Who_Admit_Wrongdoing.pdf) · [Abstract & BibTeX](/publication/2026-users-who-admit-wrongdoing) · [Preprint (Zenodo)](https://doi.org/10.5281/zenodo.24484561)
