@@ -18,6 +18,10 @@ Reliability of large language models: abstention and "I don't know", hallucinati
 
 ## Publications
 
+- **Everyday System Prompts Make Language Models Stop Saying "I Don't Know".**  
+  Shubham Thorat. *Accepted at the AAAI-27 Workshop on Deployable AI (DAI)*, Montréal, February 2027.  
+  [PDF](/files/Thorat_2026_Everyday_System_Prompts.pdf) · [Abstract & BibTeX](/publication/2026-everyday-system-prompts)
+
 - **Pushing a Language Model toward Agreement Lowers "I Don't Know", but Random Pushes Move It Too.**  
   Shubham Thorat. *Accepted at the AAAI-27 Workshop ANTHROLOGOS: To Be or Not to Be Anthropomorphic: Mechanism vs. Illusion in AI*, Montréal, February 2027.  
   [PDF](/files/Thorat_2026_Pushing_Toward_Agreement.pdf) · [Abstract & BibTeX](/publication/2026-pushing-toward-agreement)
